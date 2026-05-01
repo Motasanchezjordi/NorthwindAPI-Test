@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="NorthwindAPI/NorthwindAPI.csproj" />
+  <Project Path="NothwindAPI.Tests/NothwindAPI.Tests.csproj" />
+</Solution>
